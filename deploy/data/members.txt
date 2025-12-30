@@ -1,0 +1,9 @@
+MEM001|John Doe|john.doe@email.com|555-0123|0.0|
+
+MEM002|Jane Smith|jane.smith@email.com|555-0124|0.0|
+
+MEM003|Bob Johnson|bob.johnson@email.com|555-0125|0.0|
+
+MEM004|Alice Brown|alice.brown@email.com|555-0126|0.0|
+
+MEM005|Charlie Wilson|charlie.wilson@email.com|555-0127|0.0|

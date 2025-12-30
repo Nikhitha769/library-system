@@ -1,0 +1,2 @@
+Main-Class: library.Main 
+Class-Path: . 

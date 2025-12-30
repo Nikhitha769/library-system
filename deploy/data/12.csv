@@ -1,0 +1,15 @@
+=== BOOKS ===
+ISBN,Title,Author,Year,Available,BorrowedBy,DueDate
+9780134685991,Effective Java,Joshua Bloch,2018,true,,
+9781617294945,Spring in Action,Craig Walls,2020,true,,
+9781492052205,Fluent Python,Luciano Ramalho,2021,true,,
+9780132350884,Clean Code,Robert C. Martin,2008,true,,
+9780134494166,Design Patterns,Erich Gamma,1994,true,,
+
+=== MEMBERS ===
+ID,Name,Email,Phone,FineAmount,BorrowedBooks
+MEM001,John Doe,john.doe@email.com,555-0123,0.00,
+MEM002,Jane Smith,jane.smith@email.com,555-0124,0.00,
+MEM003,Bob Johnson,bob.johnson@email.com,555-0125,0.00,
+MEM004,Alice Brown,alice.brown@email.com,555-0126,0.00,
+MEM005,Charlie Wilson,charlie.wilson@email.com,555-0127,0.00,
